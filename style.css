@@ -1,0 +1,125 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 95vh;
+    max-width: 1440px;
+    background-color: hsl(0, 0%, 95%);
+    margin-inline: auto;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* 3 boxes inside main-container */
+#sedans {
+    background-color: hsl(31, 77%, 52%);
+}
+
+#suvs {
+    background-color: hsl(184, 100%, 22%);
+}
+
+#luxury {
+    background-color: hsl(179, 100%, 13%);
+}
+
+/* following rule will be applied to all the direct children of main-container */
+.main-container > * {
+    padding: 4rem;
+    max-width: 200px;
+}
+
+p {
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: 15px;
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 400;
+    margin-bottom: 5rem;
+    line-height: 30px;
+}
+
+h1 {
+    font-family: "Big Shoulders", sans-serif;
+    font-weight: 500;
+    color: hsl(0, 0%, 95%);
+    font-size: 2.5rem;
+}
+
+a {
+    background-color: hsl(0, 0%, 95%);
+    font-family: "Lexend Deca", sans-serif;
+    text-decoration: none;
+    font-size: 0.99rem;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+}
+
+#sedans a {
+    color: hsl(31, 77%, 52%);
+}
+
+#sedans a:active {
+    background-color: hsl(31, 77%, 52%);;
+    border:2px solid white;
+    color: hsl(0, 0%, 95%);
+}
+
+#suvs a {
+    color: hsl(184, 100%, 22%);
+}
+
+#suvs a:active {
+    border:2px solid white;
+    background-color: hsl(184, 100%, 22%);
+    color: hsl(0, 0%, 95%);
+}
+
+#luxury a {
+    color: hsl(179, 100%, 13%);
+}
+
+#luxury a:active {
+    border:2px solid white;
+    background-color: hsl(179, 100%, 13%);
+    color: hsl(0, 0%, 95%);
+}
+
+/* for making page responsive */
+
+@media (max-width:880px)  {
+    a {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    }
+
+    p {
+    font-size: 15px;
+    margin-bottom: 4rem;
+    line-height: 25px;
+    }
+
+    .main-container>* {
+    padding: 3rem;
+    width: 200px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width:695px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .container {
+        height: auto;
+    }
+}
