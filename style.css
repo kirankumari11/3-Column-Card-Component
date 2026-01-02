@@ -16,15 +16,15 @@
 }
 
 /* 3 boxes inside main-container */
-#sedans {
+.sedans {
     background-color: hsl(31, 77%, 52%);
 }
 
-#suvs {
+.suvs {
     background-color: hsl(184, 100%, 22%);
 }
 
-#luxury {
+.luxury {
     background-color: hsl(179, 100%, 13%);
 }
 
@@ -39,8 +39,8 @@ p {
     font-size: 15px;
     font-family: "Lexend Deca", sans-serif;
     font-weight: 400;
-    margin-bottom: 5rem;
     line-height: 30px;
+    margin-bottom: 5rem;
 }
 
 h1 {
@@ -50,7 +50,7 @@ h1 {
     font-size: 2.5rem;
 }
 
-a {
+.btn {
     background-color: hsl(0, 0%, 95%);
     font-family: "Lexend Deca", sans-serif;
     text-decoration: none;
@@ -59,31 +59,31 @@ a {
     border-radius: 30px;
 }
 
-#sedans a {
+.sedans .btn {
     color: hsl(31, 77%, 52%);
 }
 
-#sedans a:active {
+.sedans .btn:active {
     background-color: hsl(31, 77%, 52%);;
     border:2px solid white;
     color: hsl(0, 0%, 95%);
 }
 
-#suvs a {
+.suvs .btn {
     color: hsl(184, 100%, 22%);
 }
 
-#suvs a:active {
+.suvs .btn:active {
     border:2px solid white;
     background-color: hsl(184, 100%, 22%);
     color: hsl(0, 0%, 95%);
 }
 
-#luxury a {
+.luxury .btn {
     color: hsl(179, 100%, 13%);
 }
 
-#luxury a:active {
+.luxury .btn:active {
     border:2px solid white;
     background-color: hsl(179, 100%, 13%);
     color: hsl(0, 0%, 95%);
@@ -91,8 +91,24 @@ a {
 
 /* for making page responsive */
 
-@media (max-width:880px)  {
-    a {
+@media (min-width:275px) and (max-width:750px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .container {
+        height: auto;
+    }
+
+    .btn {
+        font-size: 0.8rem;
+        padding: 0.5rem 1rem;
+        border-radius: 25px;
+    }
+}
+
+@media (max-width:900px)  {
+    .btn {
     font-size: 0.9rem;
     padding: 0.5rem 1rem;
     border-radius: 30px;
@@ -100,26 +116,15 @@ a {
 
     p {
     font-size: 15px;
-    margin-bottom: 4rem;
+    margin-bottom: 4.5rem;
     line-height: 25px;
     }
 
     .main-container>* {
     padding: 3rem;
-    width: 200px;
     }
 
     h1 {
         font-size: 2rem;
-    }
-}
-
-@media (max-width:695px) {
-    .main-container {
-        flex-direction: column;
-    }
-
-    .container {
-        height: auto;
     }
 }
